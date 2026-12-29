@@ -1,0 +1,14 @@
+# To run interactivity inside container using docker compose => docker compose run --service-ports [service name]
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - 3000:3000
+    stdin_open: true # -i
+    tty: true # -t
+    volumes:
+      - .:/app
+      - /app/node_modules

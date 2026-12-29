@@ -10,4 +10,4 @@ COPY . .
 
 EXPOSE 3000
 
-CMD ["npx", "tsx", "--watch", "src/main.ts"]
+CMD ["npx", "nest", "start",  "--watch"]
