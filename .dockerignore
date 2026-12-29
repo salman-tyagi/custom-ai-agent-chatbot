@@ -1,0 +1,43 @@
+# Dependencies & Build Artifacts
+node_modules
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+dist
+build
+coverage
+
+# Environment Variables (Secrets)
+.env
+.env.*
+!.env.example
+
+# Git & CI/CD
+.git
+.gitignore
+.github
+.gitlab-ci.yml
+.gitattributes
+
+# Docker Files
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# IDE & OS Files
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# Documentation & Tests
+*.md
+LICENSE
+test
+**/*.spec.ts
+**/*.e2e-spec.ts
+
+# Linting & Formatting Configs (Optional: remove if running lint inside Docker)
+.eslintrc*
+.prettierrc*
+.editorconfig
